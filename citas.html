@@ -15,7 +15,9 @@
 </head>
 <body class="citas-page">
 
+    <!-- Header minimalista -->
     <header class="header">
+        <div class="scroll-progress-bar" aria-hidden="true"></div>
         <div class="container nav-container">
             <a href="index.html" class="logo">
                 <img src="img/logo.png" alt="Logo Radiante Studio" class="logo-img">
@@ -26,90 +28,313 @@
         </div>
     </header>
 
-    <main class="citas-minimal">
-        <div class="container citas-minimal-box">
-            <span class="section-eyebrow">Radiante Studio</span>
-            <h1 class="section-title">Agenda tu cita</h1>
-            <p class="section-subtitle">Elige especialista, servicio y día en segundos.</p>
+    <!-- Portada de Citas -->
+    <main class="citas-hero">
+        <div class="container citas-hero-grid">
+            <!-- Columna izquierda -->
+            <div class="citas-hero-content">
+                <span class="hero-eyebrow">Atención privada &bull; Con cita previa</span>
 
-            <button type="button" class="btn btn-gold" data-open-sheet>
-                Reservar cita &rarr;
-            </button>
+                <h1 class="hero-title">
+                    Un momento<br>
+                    reservado<br>
+                    <em>solo para ti.</em>
+                </h1>
+
+                <p class="hero-description">
+                    Bienvenido a tu espacio de calma y estilismo de autor. Elige tu especialista, el ritual que deseas y el horario ideal en una experiencia pensada sin prisas.
+                </p>
+
+                <div class="hero-actions">
+                    <button type="button" class="btn btn-gold" data-open-sheet>
+                        Reservar cita privada &rarr;
+                    </button>
+                </div>
+
+                <div class="citas-meta">
+                    <div class="citas-meta-item">
+                        <span class="citas-meta-label">Ubicación</span>
+                        <span class="citas-meta-value">Nivel 1, Local 12</span>
+                    </div>
+                    <div class="citas-meta-item">
+                        <span class="citas-meta-label">Horario</span>
+                        <span class="citas-meta-value">Lun–Sáb · 9:00 AM – 6:30 PM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna derecha: Mazo de tarjetas con foto y cambio sutil -->
+            <div class="citas-stack-col">
+                <div class="stack-header">
+                    <span class="stack-eyebrow">Nuestro Equipo</span>
+                    <span class="stack-hint">Toca una tarjeta para agendar</span>
+                </div>
+
+                <div class="specialist-stack" id="specialistStack">
+                    <button
+                        type="button"
+                        class="stack-card"
+                        data-pos="0"
+                        data-open-sheet
+                        data-preset-specialist="Martina Vega"
+                        data-preset-role="Lashista"
+                        data-preset-service="Extensiones o Lifting"
+                    >
+                        <img src="img/lashista.jpg" alt="Martina Vega" class="stack-card-photo">
+                        <div class="stack-card-info">
+                            <span class="stack-role">Lashista Especialista</span>
+                            <h3 class="stack-name">Martina Vega</h3>
+                            <span class="stack-cta">Diseño de Mirada &rarr;</span>
+                        </div>
+                    </button>
+
+                    <button
+                        type="button"
+                        class="stack-card"
+                        data-pos="1"
+                        data-open-sheet
+                        data-preset-specialist="Elena Rivas"
+                        data-preset-role="Estilista"
+                        data-preset-service="Balayage & Brillo"
+                    >
+                        <img src="img/estilista.jpg" alt="Elena Rivas" class="stack-card-photo">
+                        <div class="stack-card-info">
+                            <span class="stack-role">Estilista Principal</span>
+                            <h3 class="stack-name">Elena Rivas</h3>
+                            <span class="stack-cta">Cabello &amp; Color &rarr;</span>
+                        </div>
+                    </button>
+
+                    <button
+                        type="button"
+                        class="stack-card"
+                        data-pos="2"
+                        data-open-sheet
+                        data-preset-specialist="Sofía Méndez"
+                        data-preset-role="Manicurista"
+                        data-preset-service="Manicura / Sistemas"
+                    >
+                        <img src="img/manicurista1.jpg" alt="Sofía Méndez" class="stack-card-photo">
+                        <div class="stack-card-info">
+                            <span class="stack-role">Manicurista Experta</span>
+                            <h3 class="stack-name">Sofía Méndez</h3>
+                            <span class="stack-cta">Manicura &amp; Nail Art &rarr;</span>
+                        </div>
+                    </button>
+
+                    <button
+                        type="button"
+                        class="stack-card"
+                        data-pos="3"
+                        data-open-sheet
+                        data-preset-specialist="Laura Castillo"
+                        data-preset-role="Manicurista"
+                        data-preset-service="Manicura / Sistemas"
+                    >
+                        <img src="img/manicurista2.jpg" alt="Laura Castillo" class="stack-card-photo">
+                        <div class="stack-card-info">
+                            <span class="stack-role">Manicurista de Sistemas</span>
+                            <h3 class="stack-name">Laura Castillo</h3>
+                            <span class="stack-cta">Sistemas &amp; Diseño &rarr;</span>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="stack-controls">
+                    <button type="button" class="stack-nav-btn" id="stackPrevBtn" aria-label="Anterior especialista">&lsaquo;</button>
+                    <div class="stack-dots" id="stackDots">
+                        <button type="button" class="stack-dot is-active" data-index="0" aria-label="Ver Martina Vega"></button>
+                        <button type="button" class="stack-dot" data-index="1" aria-label="Ver Elena Rivas"></button>
+                        <button type="button" class="stack-dot" data-index="2" aria-label="Ver Sofía Méndez"></button>
+                        <button type="button" class="stack-dot" data-index="3" aria-label="Ver Laura Castillo"></button>
+                    </div>
+                    <button type="button" class="stack-nav-btn" id="stackNextBtn" aria-label="Siguiente especialista">&rsaquo;</button>
+                </div>
+            </div>
         </div>
+
+        <!-- Tres pilares -->
+        <section class="container citas-pillars" id="rituales">
+            <article class="pillar-item">
+                <span class="pillar-num">I</span>
+                <div>
+                    <h3>Diagnóstico personalizado</h3>
+                    <p>Cada cita inicia escuchando tus deseos para diseñar un resultado armónico con tus facciones.</p>
+                </div>
+            </article>
+
+            <article class="pillar-item">
+                <span class="pillar-num">II</span>
+                <div>
+                    <h3>Atmósfera de calma</h3>
+                    <p>Iluminación cálida, bebida de cortesía y atención dedicada exclusivamente a ti durante tu sesión.</p>
+                </div>
+            </article>
+
+            <article class="pillar-item">
+                <span class="pillar-num">III</span>
+                <div>
+                    <h3>Precisión de autor</h3>
+                    <p>Técnicas contemporáneas y productos de alta gama para un acabado impecable y duradero.</p>
+                </div>
+            </article>
+        </section>
     </main>
 
-    <dialog id="quickBookingSheet" class="sheet-modal" aria-labelledby="sheetTitle">
-        <div class="sheet-card">
-            <header class="sheet-head">
-                <div>
-                    <span class="sheet-kicker">Radiante Studio</span>
-                    <h2 id="sheetTitle">Arma tu cita</h2>
+    <!-- Panel de reserva a 2 columnas (Estilo Durazno Suave) -->
+    <dialog class="booking-sheet" id="quickBookingSheet" closedby="any" aria-labelledby="sheetTitle">
+        <div class="sheet-card booking-layout">
+            <div class="booking-topbar">
+                <div class="booking-steps">
+                    <span class="step-item is-done">&#10003; 1. Servicio</span>
+                    <span class="step-arrow">&rarr;</span>
+                    <span class="step-item is-active">2. Especialista y Fecha</span>
+                    <span class="step-arrow">&rarr;</span>
+                    <span class="step-item">3. Confirmación</span>
                 </div>
-                <button type="button" class="sheet-close" id="closeSheetBtn" aria-label="Cerrar viñeta">&times;</button>
-            </header>
-
-            <div class="sheet-section">
-                <h3>1. Especialista</h3>
-                <div class="specialist-picker" id="specialistPicker" role="radiogroup" aria-label="Especialistas">
-                    <button type="button" class="pick-card is-selected" data-specialist="Elena Rivas" data-role="Estilista Principal" aria-checked="true">
-                        <strong>Elena Rivas</strong>
-                        <span>Estilista Principal</span>
-                    </button>
-                    <button type="button" class="pick-card" data-specialist="Martina Vega" data-role="Lashista Especialista" aria-checked="false">
-                        <strong>Martina Vega</strong>
-                        <span>Lashista Especialista</span>
-                    </button>
-                    <button type="button" class="pick-card" data-specialist="Sofía Méndez" data-role="Manicurista Senior" aria-checked="false">
-                        <strong>Sofía Méndez</strong>
-                        <span>Manicurista Senior</span>
-                    </button>
-                    <button type="button" class="pick-card" data-specialist="Laura Castillo" data-role="Manicurista" aria-checked="false">
-                        <strong>Laura Castillo</strong>
-                        <span>Manicurista</span>
-                    </button>
-                </div>
+                <button type="button" class="sheet-close" id="closeSheetBtn" aria-label="Cerrar panel">&times;</button>
             </div>
 
-            <div class="sheet-section">
-                <h3>2. Servicio</h3>
-                <div class="service-picker" id="servicePicker" role="radiogroup" aria-label="Servicios">
-                    <button type="button" class="pick-pill is-selected" data-service="Balayage &amp; Brillo" data-price="85" aria-checked="true">
-                        Balayage &amp; Brillo &middot; $85
-                    </button>
-                    <button type="button" class="pick-pill" data-service="Corte &amp; Secado" data-price="35" aria-checked="false">
-                        Corte &amp; Secado &middot; $35
-                    </button>
-                    <button type="button" class="pick-pill" data-service="Manicura / Sistemas" data-price="40" aria-checked="false">
-                        Manicura / Sistemas &middot; $40
-                    </button>
-                    <button type="button" class="pick-pill" data-service="Extensiones o Lifting" data-price="45" aria-checked="false">
-                        Extensiones o Lifting &middot; $45
-                    </button>
-                </div>
-            </div>
+            <div class="booking-grid">
+                <!-- Columna izquierda: Equipo, Calendario y Horarios -->
+                <div class="booking-main">
+                    <h2 id="sheetTitle" class="booking-main-title">Paso 2: Elige especialista y horario</h2>
 
-            <div class="sheet-section">
-                <h3>3. Día</h3>
-                <div class="day-picker" id="dayPicker" role="radiogroup" aria-label="Días">
-                    <button type="button" class="day-chip is-selected" data-day="Martes" aria-checked="true">Mar</button>
-                    <button type="button" class="day-chip" data-day="Miércoles" aria-checked="false">Mié</button>
-                    <button type="button" class="day-chip" data-day="Jueves" aria-checked="false">Jue</button>
-                    <button type="button" class="day-chip" data-day="Viernes" aria-checked="false">Vie</button>
-                    <button type="button" class="day-chip" data-day="Sábado" aria-checked="false">Sáb</button>
-                </div>
-            </div>
+                    <div class="booking-block">
+                        <span class="booking-block-label">Nuestro Equipo</span>
+                        <div class="team-select-grid" id="specialistPicker" role="radiogroup" aria-label="Seleccionar especialista">
+                            <button type="button" class="team-select-card is-selected" data-specialist="Elena Rivas" data-role="Estilista" data-service="Balayage & Brillo" aria-checked="true">
+                                <img src="img/estilista.jpg" alt="Elena Rivas" class="team-avatar">
+                                <div class="team-select-info">
+                                    <div class="team-select-top">
+                                        <strong>Elena Rivas</strong>
+                                        <span class="team-badge-check">&#10003; Seleccionada</span>
+                                    </div>
+                                    <small>Estilista Principal &bull; Cabello, Corte &amp; Color</small>
+                                </div>
+                            </button>
 
-            <footer class="sheet-footer">
-                <div class="sheet-summary" id="sheetSummary">
-                    Elena Rivas &middot; Balayage &amp; Brillo &middot; Martes ($85)
+                            <button type="button" class="team-select-card" data-specialist="Martina Vega" data-role="Lashista" data-service="Extensiones o Lifting" aria-checked="false">
+                                <img src="img/lashista.jpg" alt="Martina Vega" class="team-avatar">
+                                <div class="team-select-info">
+                                    <div class="team-select-top">
+                                        <strong>Martina Vega</strong>
+                                        <span class="team-badge-check">&#10003; Seleccionada</span>
+                                    </div>
+                                    <small>Lashista Especializada &bull; Extensiones &amp; Lifting</small>
+                                </div>
+                            </button>
+
+                            <button type="button" class="team-select-card" data-specialist="Sofía Méndez" data-role="Manicurista" data-service="Manicura / Sistemas" aria-checked="false">
+                                <img src="img/manicurista1.jpg" alt="Sofía Méndez" class="team-avatar">
+                                <div class="team-select-info">
+                                    <div class="team-select-top">
+                                        <strong>Sofía Méndez</strong>
+                                        <span class="team-badge-check">&#10003; Seleccionada</span>
+                                    </div>
+                                    <small>Manicurista Senior &bull; Nail Art &amp; Manicura Rusa</small>
+                                </div>
+                            </button>
+
+                            <button type="button" class="team-select-card" data-specialist="Laura Castillo" data-role="Manicurista" data-service="Manicura / Sistemas" aria-checked="false">
+                                <img src="img/manicurista2.jpg" alt="Laura Castillo" class="team-avatar">
+                                <div class="team-select-info">
+                                    <div class="team-select-top">
+                                        <strong>Laura Castillo</strong>
+                                        <span class="team-badge-check">&#10003; Seleccionada</span>
+                                    </div>
+                                    <small>Manicurista &bull; Esmaltado Semipermanente &amp; SPA</small>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="booking-block">
+                        <span class="booking-block-label">Servicio</span>
+                        <div class="service-pills-grid" id="servicePicker" role="radiogroup" aria-label="Seleccionar servicio">
+                            <button type="button" class="service-pill is-selected" data-service="Balayage & Brillo" data-price="85" aria-checked="true">Balayage &amp; Brillo &bull; $85</button>
+                            <button type="button" class="service-pill" data-service="Corte & Secado" data-price="35" aria-checked="false">Corte &amp; Secado &bull; $35</button>
+                            <button type="button" class="service-pill" data-service="Manicura / Sistemas" data-price="40" aria-checked="false">Manicura / Sistemas &bull; $40</button>
+                            <button type="button" class="service-pill" data-service="Extensiones o Lifting" data-price="45" aria-checked="false">Extensiones o Lifting &bull; $45</button>
+                        </div>
+                    </div>
+
+                    <div class="booking-block">
+                        <span class="booking-block-label">Selecciona la fecha</span>
+                        <div class="calendar-row">
+                            <div class="mini-calendar">
+                                <div class="mini-cal-header">
+                                    <button type="button" class="cal-nav" id="calPrevBtn" aria-label="Mes anterior">&lsaquo;</button>
+                                    <strong id="calMonthLabel">Enero 2027</strong>
+                                    <button type="button" class="cal-nav" id="calNextBtn" aria-label="Mes siguiente">&rsaquo;</button>
+                                </div>
+                                <div class="mini-cal-weekdays">
+                                    <span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sa</span><span>Do</span>
+                                </div>
+                                <div class="mini-cal-days" id="calDaysGrid"></div>
+                            </div>
+
+                            <div class="selected-date-display">
+                                <strong id="selectedDayName">Martes</strong>
+                                <span id="selectedDateFull">5 de Enero</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="booking-block" id="slotsSection">
+                        <span class="booking-block-label" id="slotsHeading">Horarios disponibles para Elena Rivas</span>
+                        <div class="slots-row" id="morningSlotsRow">
+                            <span class="slots-period-label">Mañana:</span>
+                        </div>
+                        <div class="slots-row" id="afternoonSlotsRow">
+                            <span class="slots-period-label">Tarde:</span>
+                        </div>
+                    </div>
                 </div>
-                <div class="sheet-actions">
-                    <button type="button" class="btn btn-outline" id="cancelSheetBtn">Cancelar</button>
-                    <button type="button" class="btn btn-gold" id="sheetNextBtn">Continuar</button>
-                </div>
-            </footer>
+
+                <!-- Columna derecha: Resumen de tu Cita -->
+                <aside class="booking-summary-card">
+                    <h3 class="summary-card-title">Resumen de tu Cita</h3>
+
+                    <div class="summary-detail">
+                        <span class="summary-detail-label">Servicio</span>
+                        <strong id="recService">Balayage &amp; Brillo &bull; $85</strong>
+                    </div>
+
+                    <div class="summary-detail">
+                        <span class="summary-detail-label">Especialista</span>
+                        <strong id="recSpecialist">Elena Rivas (Estilista)</strong>
+                    </div>
+
+                    <div class="summary-detail">
+                        <span class="summary-detail-label">Fecha</span>
+                        <strong id="recDate">Martes 5 de Enero, 2027</strong>
+                    </div>
+
+                    <div class="summary-detail">
+                        <span class="summary-detail-label">Hora</span>
+                        <strong id="recTime">10:00 AM (Duración aprox: 2h 30m)</strong>
+                    </div>
+
+                    <div class="summary-total-row">
+                        <span>Total Estimado:</span>
+                        <strong id="recPrice">$85.00</strong>
+                    </div>
+
+                    <button type="button" class="btn btn-gold summary-cta-btn" id="sheetNextBtn">
+                        CONTINUAR A CONFIRMACIÓN &rarr;
+                    </button>
+
+                    <p class="summary-footnote">Cancelación gratuita hasta 24h antes &bull; Pago en el salón</p>
+                </aside>
+            </div>
         </div>
     </dialog>
+
+    <!-- Notificación Toast -->
+    <div class="booking-toast" id="bookingToast" role="status" aria-live="polite" hidden>
+        <span id="bookingToastText">Cita lista en WhatsApp.</span>
+    </div>
 
     <script src="js/app.js"></script>
 </body>

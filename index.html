@@ -6,12 +6,10 @@
     <!-- Ícono de la pestaña (Favicon) -->
     <link rel="icon" type="image/png" href="img/logo.png">
     <title>Radiante Studio</title>
-    
-   
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    
 
     <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -19,6 +17,7 @@
 
     <!-- Header / Barra de navegación -->
     <header class="header">
+        <div class="scroll-progress-bar" aria-hidden="true"></div>
         <div class="container nav-container">
             <!-- Logo y Título en imágenes separadas y equilibradas -->
             <a href="#inicio" class="logo">
@@ -37,11 +36,11 @@
                 </ul>
             </nav>
 
-            <!-- Botón que llevará al futuro HTML de citas -->
+            <!-- Botón que lleva a la página de citas -->
             <a href="citas.html" class="btn btn-gold btn-nav">Reservar Cita</a>
 
             <!-- Botón Menú Móvil -->
-            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-controls="navLinks" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -51,14 +50,20 @@
 
     <!-- Sección Hero (Portada) -->
     <main class="hero" id="inicio">
+        <!-- Luces ambientales sutiles -->
+        <div class="hero-ambient" aria-hidden="true">
+            <span class="ambient-orb orb-1"></span>
+            <span class="ambient-orb orb-2"></span>
+        </div>
+
         <div class="container hero-grid">
             <!-- Columna Izquierda -->
             <div class="hero-content">
                 <span class="hero-eyebrow">Alta Peluquería &bull; Manicura &bull; Diseño de Pestañas</span>
-                
+
                 <h1 class="hero-title">
                     El arte de resaltar<br>
-                    tu belleza natural.
+                    <em>tu belleza natural.</em>
                 </h1>
 
                 <p class="hero-description">
@@ -94,7 +99,7 @@
             <!-- Columna para imagen de portada -->
             <div class="hero-visual">
                 <div class="hero-image-wrapper">
-                    <div class="hero-image-placeholder">
+                    <div class="hero-image-placeholder sheen-surface">
                         <img src="img/portada.jpg" alt="Radiante Studio">
                     </div>
                 </div>
@@ -102,7 +107,6 @@
         </div>
     </main>
 
-    
     <!-- Sección de Servicios -->
     <section class="section" id="servicios">
         <div class="container">
@@ -113,21 +117,21 @@
             </div>
 
             <div class="services-grid">
-                <article class="service-card">
+                <article class="service-card sheen-surface">
                     <span class="service-num">01</span>
                     <h3>Alta Peluquería</h3>
                     <p>Cortes de autor, diseño de color, balayage, hidrataciones profundas y peinados editoriales adaptados a la forma de tu rostro.</p>
                     <a href="citas.html" class="service-link">Agendar servicio &rarr;</a>
                 </article>
 
-                <article class="service-card">
+                <article class="service-card sheen-surface">
                     <span class="service-num">02</span>
                     <h3>Manicura &amp; Nail Art</h3>
                     <p>Manicura combinada, esmaltado semipermanente, nivelación, acrílicas y diseños minimalistas con acabado impecable y duradero.</p>
                     <a href="citas.html" class="service-link">Agendar servicio &rarr;</a>
                 </article>
 
-                <article class="service-card">
+                <article class="service-card sheen-surface">
                     <span class="service-num">03</span>
                     <h3>Diseño de Pestañas</h3>
                     <p>Extensiones clásicas, volumen tecnológico, efecto rímel y lifting con nutrición para una mirada natural y expresiva.</p>
@@ -148,7 +152,7 @@
 
             <div class="team-cards-grid">
                 <div class="member-card">
-                    <div class="member-photo">
+                    <div class="member-photo sheen-surface">
                         <img src="img/estilista.jpg" alt="Estilista de Autor">
                     </div>
                     <h3>Estilista de Autor</h3>
@@ -156,23 +160,23 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo">
+                    <div class="member-photo sheen-surface">
                         <img src="img/manicurista1.jpg" alt="Manicurista Experta">
                     </div>
-                    <h3>Manicurista </h3>
+                    <h3>Manicurista</h3>
                     <span class="member-role">Manicura &amp; Nail Art</span>
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo">
+                    <div class="member-photo sheen-surface">
                         <img src="img/manicurista2.jpg" alt="Manicurista Experta">
                     </div>
-                    <h3>Manicurista </h3>
+                    <h3>Manicurista</h3>
                     <span class="member-role">Sistemas &amp; Diseño</span>
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo">
+                    <div class="member-photo sheen-surface">
                         <img src="img/lashista.jpg" alt="Lashista Especializada">
                     </div>
                     <h3>Lashista</h3>
@@ -241,18 +245,16 @@
         </div>
     </section>
 
-    <!-- Footer / Contacto y Ubícanos reorganizado -->
+    <!-- Footer / Contacto y Ubícanos -->
     <footer class="footer" id="contacto">
         <div class="container">
             <div class="footer-top">
-                <!-- Columna Marca -->
                 <div class="footer-brand">
                     <img src="img/logo.png" alt="Logo Radiante Studio" class="footer-logo">
                     <h3 class="footer-brand-title">Radiante Studio</h3>
                     <p class="footer-tagline">Alta peluquería, manicura de precisión y diseño de pestañas a medida.</p>
                 </div>
 
-                <!-- Columna Contacto -->
                 <div class="footer-col">
                     <span class="footer-eyebrow">Atención Directa</span>
                     <h4>Contacto</h4>
@@ -272,7 +274,6 @@
                     </div>
                 </div>
 
-                <!-- Columna Horarios -->
                 <div class="footer-col">
                     <span class="footer-eyebrow">Disponibilidad</span>
                     <h4>Horarios</h4>
@@ -288,7 +289,6 @@
                     </div>
                 </div>
 
-                <!-- Columna Ubícanos -->
                 <div class="footer-col">
                     <span class="footer-eyebrow">Visítanos</span>
                     <h4>Ubícanos</h4>
@@ -304,6 +304,6 @@
         </div>
     </footer>
 
+    <script src="js/app.js"></script>
 </body>
 </html>
-
