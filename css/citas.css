@@ -1,0 +1,227 @@
+
+/* Estilos generales de citas.html */
+
+
+
+.citas-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.citas-minimal {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 4rem 0;
+}
+
+.citas-minimal-box {
+    max-width: 560px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.citas-minimal-box .section-title {
+    margin-bottom: 0;
+}
+
+.citas-minimal-box .section-subtitle {
+    margin-bottom: 0.75rem;
+}
+
+/* Viñeta */
+.sheet-modal {
+    border: none;
+    padding: 0;
+    background: transparent;
+    max-width: 680px;
+    width: calc(100% - 2rem);
+    margin: auto;
+}
+
+.sheet-modal::backdrop {
+    background: rgba(30, 29, 27, 0.55);
+    backdrop-filter: blur(4px);
+}
+
+.sheet-card {
+    background: var(--bg-cream, #FCFBF7);
+    border: 1px solid var(--border-gold, rgba(196, 162, 85, 0.35));
+    border-radius: 6px;
+    padding: 1.5rem;
+    color: var(--text-dark, #1E1D1B);
+}
+
+.sheet-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.25rem;
+}
+
+.sheet-close {
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+    color: var(--text-muted, #5C5954);
+}
+
+.sheet-section {
+    margin-bottom: 1.25rem;
+}
+
+.sheet-section h3 {
+    font-family: var(--font-serif, Georgia, serif);
+    font-size: 1.2rem;
+    margin-bottom: 0.6rem;
+}
+
+.specialist-picker {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+}
+
+.pick-card,
+.pick-pill,
+.day-chip {
+    background: #FFFFFF;
+    border: 1px solid rgba(196, 162, 85, 0.35);
+    border-radius: 4px;
+    padding: 0.7rem 0.85rem;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+    text-align: left;
+    transition: var(--transition, 0.2s ease);
+}
+
+.service-picker,
+.day-picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.is-selected {
+    border-color: var(--gold-dark, #A6863E);
+    background: #F6F1E6;
+    box-shadow: inset 0 0 0 1px var(--gold-dark, #A6863E);
+}
+
+.sheet-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    border-top: 1px solid rgba(196, 162, 85, 0.25);
+    padding-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.sheet-summary {
+    font-size: 0.9rem;
+    color: var(--text-muted, #5C5954);
+}
+
+.sheet-actions {
+    display: flex;
+    gap: 0.6rem;
+}
+
+@media (max-width: 576px) {
+    .specialist-picker {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Bloque de estilos del recibo de transaccion */
+.sheet-receipt {
+    background: #FFFFFF;
+    border: 1px solid rgba(196, 162, 85, 0.35);
+    border-radius: 4px;
+    padding: 0.75rem 0.9rem;
+    margin-bottom: 1rem;
+    display: grid;
+    gap: 0.35rem;
+    font-size: 0.9rem;
+}
+
+.sheet-receipt-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    color: var(--text-muted, #5C5954);
+}
+
+.sheet-receipt-row strong {
+    color: var(--text-dark, #1E1D1B);
+    font-weight: 600;
+}
+
+.sheet-receipt-row.is-total {
+    border-top: 1px solid rgba(196, 162, 85, 0.25);
+    padding-top: 0.45rem;
+    margin-top: 0.15rem;
+    font-size: 0.98rem;
+}
+
+
+/* Estilos css para el apartado de seleccion de horario */
+
+.slots-section {
+    margin-bottom: 1.15rem;
+}
+
+.slots-heading {
+    font-family: var(--font-serif, Georgia, serif);
+    font-size: 1.15rem;
+    margin-bottom: 0.55rem;
+}
+
+.slots-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.55rem;
+}
+
+.slots-period {
+    font-size: 0.82rem;
+    color: var(--text-muted, #5C5954);
+    min-width: 68px;
+}
+
+.slot-btn {
+    background: #FFFFFF;
+    border: 1px solid rgba(46, 125, 50, 0.45);
+    color: #1E1D1B;
+    border-radius: 4px;
+    padding: 0.45rem 0.7rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.slot-btn.is-selected {
+    background: var(--gold-dark, #A6863E);
+    border-color: var(--gold-dark, #A6863E);
+    color: #FFFFFF;
+}
+
+.slot-btn.is-busy {
+    background: #FDF2F2;
+    border-color: rgba(198, 40, 40, 0.45);
+    color: #9E2A2B;
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
