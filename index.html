@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Ícono de la pestaña (Favicon) -->
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <title>Radiante Studio</title>
+    
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Header / Barra de navegación -->
+    <header class="header">
+        <div class="container nav-container">
+            <!-- Logo y Título en imágenes separadas y equilibradas -->
+            <a href="#inicio" class="logo">
+                <img src="img/logo.png" alt="Logo Radiante Studio" class="logo-img">
+                <img src="img/titulo.png" alt="Radiante Studio" class="logo-title-img">
+            </a>
+
+            <!-- Enlaces internos dentro del mismo HTML -->
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#equipo">Nuestro Equipo</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botón que llevará al futuro HTML de citas -->
+            <a href="citas.html" class="btn btn-gold btn-nav">Reservar Cita</a>
+
+            <!-- Botón Menú Móvil -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sección Hero (Portada) -->
+    <main class="hero" id="inicio">
+        <div class="container hero-grid">
+            <!-- Columna Izquierda -->
+            <div class="hero-content">
+                <span class="hero-eyebrow">Alta Peluquería &bull; Manicura &bull; Diseño de Pestañas</span>
+                
+                <h1 class="hero-title">
+                    El arte de resaltar<br>
+                    tu belleza natural.
+                </h1>
+
+                <p class="hero-description">
+                    Un concepto exclusivo creado para cuidar cada detalle de tu imagen. Estilismo de autor, manicura de precisión y diseño de pestañas a medida.
+                </p>
+
+                <!-- Recuadro de Equipo -->
+                <div class="team-box">
+                    <div class="team-box-title">Nuestro Equipo Especializado</div>
+                    <div class="team-box-grid">
+                        <div class="team-item">
+                            <span class="team-number">01</span>
+                            <span class="team-role">Estilista de Autor</span>
+                        </div>
+                        <div class="team-item">
+                            <span class="team-number">02</span>
+                            <span class="team-role">Manicuristas Expertas</span>
+                        </div>
+                        <div class="team-item">
+                            <span class="team-number">01</span>
+                            <span class="team-role">Lashista Especializada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botones -->
+                <div class="hero-actions">
+                    <a href="citas.html" class="btn btn-gold">Reservar Cita &rarr;</a>
+                    <a href="#servicios" class="btn btn-outline">Ver Servicios</a>
+                </div>
+            </div>
+
+            <!-- Columna para imagen de portada -->
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-placeholder">
+                        <img src="img/portada.jpg" alt="Radiante Studio">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    
+    <!-- Sección de Servicios -->
+    <section class="section" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Especialidades</span>
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-subtitle">Cada tratamiento está pensado para realzar tus facciones y brindarte una experiencia de calma y precisión.</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <span class="service-num">01</span>
+                    <h3>Alta Peluquería</h3>
+                    <p>Cortes de autor, diseño de color, balayage, hidrataciones profundas y peinados editoriales adaptados a la forma de tu rostro.</p>
+                    <a href="citas.html" class="service-link">Agendar servicio &rarr;</a>
+                </article>
+
+                <article class="service-card">
+                    <span class="service-num">02</span>
+                    <h3>Manicura &amp; Nail Art</h3>
+                    <p>Manicura combinada, esmaltado semipermanente, nivelación, acrílicas y diseños minimalistas con acabado impecable y duradero.</p>
+                    <a href="citas.html" class="service-link">Agendar servicio &rarr;</a>
+                </article>
+
+                <article class="service-card">
+                    <span class="service-num">03</span>
+                    <h3>Diseño de Pestañas</h3>
+                    <p>Extensiones clásicas, volumen tecnológico, efecto rímel y lifting con nutrición para una mirada natural y expresiva.</p>
+                    <a href="citas.html" class="service-link">Agendar servicio &rarr;</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nuestro Equipo -->
+    <section class="section section-alt" id="equipo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Talento &amp; Detalle</span>
+                <h2 class="section-title">Nuestro Equipo</h2>
+                <p class="section-subtitle">Cuatro especialistas dedicadas a brindarte atención personalizada para que te veas radiante.</p>
+            </div>
+
+            <div class="team-cards-grid">
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="img/estilista.jpg" alt="Estilista de Autor">
+                    </div>
+                    <h3>Estilista de Autor</h3>
+                    <span class="member-role">Cabello &amp; Color</span>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="img/manicurista1.jpg" alt="Manicurista Experta">
+                    </div>
+                    <h3>Manicurista </h3>
+                    <span class="member-role">Manicura &amp; Nail Art</span>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="img/manicurista2.jpg" alt="Manicurista Experta">
+                    </div>
+                    <h3>Manicurista </h3>
+                    <span class="member-role">Sistemas &amp; Diseño</span>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="img/lashista.jpg" alt="Lashista Especializada">
+                    </div>
+                    <h3>Lashista</h3>
+                    <span class="member-role">Extensiones &amp; Lifting</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Galería (Collage de 15 imágenes) -->
+    <section class="section" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Portafolio Visual</span>
+                <h2 class="section-title">Galería</h2>
+                <p class="section-subtitle">Una pequeña muestra de nuestros trabajos.</p>
+            </div>
+
+            <div class="collage-grid">
+                <div class="collage-item tall">
+                    <img src="img/g1.jpg" alt="Trabajo 1">
+                </div>
+                <div class="collage-item">
+                    <img src="img/g2.jpg" alt="Trabajo 2">
+                </div>
+                <div class="collage-item wide">
+                    <img src="img/g3.jpg" alt="Trabajo 3">
+                </div>
+                <div class="collage-item">
+                    <img src="img/g4.jpg" alt="Trabajo 4">
+                </div>
+                <div class="collage-item tall">
+                    <img src="img/g5.jpg" alt="Trabajo 5">
+                </div>
+                <div class="collage-item">
+                    <img src="img/g6.jpg" alt="Trabajo 6">
+                </div>
+                <div class="collage-item">
+                    <img src="img/g7.jpg" alt="Trabajo 7">
+                </div>
+                <div class="collage-item tall">
+                    <img src="img/g8.jpg" alt="Trabajo 8">
+                </div>
+                <div class="collage-item wide">
+                    <img src="img/g9.jpg" alt="Trabajo 9">
+                </div>
+                <div class="collage-item">
+                    <img src="img/g10.jpg" alt="Trabajo 10">
+                </div>
+                <div class="collage-item">
+                    <img src="img/g11.jpg" alt="Trabajo 11">
+                </div>
+                <div class="collage-item tall">
+                    <img src="img/g12.jpg" alt="Trabajo 12">
+                </div>
+                <div class="collage-item">
+                    <img src="img/g13.jpg" alt="Trabajo 13">
+                </div>
+                <div class="collage-item wide">
+                    <img src="img/g14.jpg" alt="Trabajo 14">
+                </div>
+                <div class="collage-item">
+                    <img src="img/g15.jpg" alt="Trabajo 15">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contacto y Ubícanos reorganizado -->
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <div class="footer-top">
+                <!-- Columna Marca -->
+                <div class="footer-brand">
+                    <img src="img/logo.png" alt="Logo Radiante Studio" class="footer-logo">
+                    <h3 class="footer-brand-title">Radiante Studio</h3>
+                    <p class="footer-tagline">Alta peluquería, manicura de precisión y diseño de pestañas a medida.</p>
+                </div>
+
+                <!-- Columna Contacto -->
+                <div class="footer-col">
+                    <span class="footer-eyebrow">Atención Directa</span>
+                    <h4>Contacto</h4>
+                    <div class="footer-info-list">
+                        <div class="footer-info-item">
+                            <span class="info-label">WhatsApp</span>
+                            <a href="#" class="info-value">+58 412 000 0000</a>
+                        </div>
+                        <div class="footer-info-item">
+                            <span class="info-label">Instagram</span>
+                            <a href="#" class="info-value">@radiantestudio</a>
+                        </div>
+                        <div class="footer-info-item">
+                            <span class="info-label">Correo</span>
+                            <a href="mailto:hola@radiantestudio.com" class="info-value">hola@radiantestudio.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Horarios -->
+                <div class="footer-col">
+                    <span class="footer-eyebrow">Disponibilidad</span>
+                    <h4>Horarios</h4>
+                    <div class="footer-info-list">
+                        <div class="footer-info-item">
+                            <span class="info-label">Martes a Sábado</span>
+                            <span class="info-value">9:00 AM – 6:30 PM</span>
+                        </div>
+                        <div class="footer-info-item">
+                            <span class="info-label">Lunes y Domingo</span>
+                            <span class="info-value">Cerrado</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Ubícanos -->
+                <div class="footer-col">
+                    <span class="footer-eyebrow">Visítanos</span>
+                    <h4>Ubícanos</h4>
+                    <p class="footer-address">Av. Principal, Centro Comercial, Nivel 1, Local 12.</p>
+                    <a href="citas.html" class="footer-cta">Agendar una cita &rarr;</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Radiante Studio. Todos los derechos reservados.</span>
+                <span class="footer-bottom-note">Atención exclusiva con cita previa</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
